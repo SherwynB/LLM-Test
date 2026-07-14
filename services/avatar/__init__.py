@@ -1,0 +1,1 @@
+"""Avatar integrations for Aurora."""

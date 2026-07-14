@@ -1,0 +1,18 @@
+include README.md
+include CONTRIBUTING.md
+include SECURITY.md
+include LICENSING.md
+include bootstrap.ps1
+include .env.example
+recursive-include docs *.md
+recursive-include scripts *.ps1 *.py
+global-exclude *.py[cod]
+global-exclude .env
+global-exclude *.egg-info
+global-exclude *.wav *.mp3 *.flac *.ogg *.m4a
+global-exclude *.vrm *.vroid *.blend *.fbx
+prune data
+prune reference
+prune models
+prune venv
+prune .venv

@@ -1,0 +1,45 @@
+# Python environments and generated files
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage/
+build/
+dist/
+*.egg-info/
+temp_gradio_audio/
+*.log
+logs/
+outputs/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Private conversation data, voice references, and model files
+data/*
+!data/README.md
+reference/*
+!reference/README.md
+models/*
+!models/README.md
+
+# Audio and avatar assets can contain personal or biometric information.
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+*.vrm
+*.vroid
+*.blend
+*.fbx
+
+# Local caches and model downloads
+.cache/
+hf_cache/

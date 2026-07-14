@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aurora-local-assistant"
+version = "0.1.0"
+description = "A local Windows voice assistant with memory, multilingual speech, and optional VMC avatar output."
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "chromadb>=0.5,<2",
+    "einops>=0.8,<1",
+    "faster-whisper>=1.1,<2",
+    "huggingface-hub>=0.26,<1",
+    "langdetect>=1.0.9,<2",
+    "numpy>=1.26,<3",
+    "ollama>=0.4,<1",
+    "python-dotenv>=1.0,<2",
+    "python-osc>=1.9,<2",
+    "safetensors>=0.4,<1",
+    "scipy>=1.14,<2",
+    "sentence-transformers>=3,<4",
+    "sounddevice>=0.5,<1",
+    "soundfile>=0.12,<1",
+    "torch>=2.4",
+    "torchaudio>=2.4",
+]
+
+[project.optional-dependencies]
+dev = ["build>=1.2"]
+
+[project.scripts]
+aurora = "main:main"
+aurora-language-demo = "language_demo:main"
+aurora-voice-demo = "voice_demo:main"
+aurora-vmc-demo = "vmc_demo:main"
+
+[tool.setuptools]
+py-modules = ["main", "language_demo", "voice_demo", "vmc_demo"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["services*"]
+namespaces = true
